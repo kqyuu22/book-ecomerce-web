@@ -29,7 +29,7 @@ Use a MySQL client (MySQL Workbench, DBeaver, etc.) to run the SQL scripts locat
     ```bash
     cd backend
     ```
-2.  Create and activate a virtual environment (Optional but recommended):
+2.  Create and activate a virtual environment (Optional):
     ```bash
     python -m venv venv
     # Windows:
@@ -63,7 +63,7 @@ See more accounts in `backend/routes/auth_routes.py`
 ### Step 2: Customer Features
 As a **customer**, you can:
 - Browse and search for books by category
-- **Note:** If you click a category with subcategories, you have to click more onto one of the subcategory to see fileter book
+- **Note:** If you click a category with subcategories, you have to click more onto one of the subcategory to see filtered book
 - View authors and top-selling authors
 - View publishers
 - Add items to cart
@@ -84,7 +84,13 @@ As an **admin**, you can:
 - Viewing all customer carts for admin -> Do this just like orders-admin.html
 - Creating/Editing/Deleting categories and subcategories for admin -> Just need to add more routes handling in admin_routes.py and index.html
 - When creating/editing/deleting Book for admin, there's no AuthorID input -> Just need to add more input in Create/Edit/Delete Book
-- Some files are still too large, too messy, hard to read
+
+### Some Shortcomings...
+- Admin still cannot manage all resources in the web (e.g. cart and category)
+- If a customer places an order and then cancel it, the admin cannot see this in Payment (and thus can still approve payment for a canceled order)
+- Some files are still too large, too messy, hard to read. This also makes the web sometimes have some synchronization and lagging issues.
+
+### Some 
 
 ## 🔐 Demo Accounts
 
